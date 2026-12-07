@@ -10,7 +10,7 @@ Inventario = [
     [202, "Block", 50, 40],
     [203, "Cuaderno", 70, 200],
     [204, "Borrador", 100, 100],
-    [205, "Zacapunta", 30, 80]
+    [205, "Sacapunta", 30, 80]
 ] 
 
 def calcular_reabastecimiento(stock_actual, stock_minimo):
