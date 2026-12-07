@@ -8,3 +8,11 @@ El programa que utilice fue Lenguaje de programación: Paython
 Plataforma: GitHub
 
 Y la funcionalidad del programa es que nos permite controlar las existencias, identificar productos ahotados y determinar cuando es necesario realizar nuevos pedidos
+
+En este programa aplique matrices, Funciones, Estructuras condicionales IF - Else  y Ciclos repetitivos FOR
+
+Autoria Propia: Marley Veronica Solarte Rodriguez
+
+Curso Fundamentos de Programacion: 213022_569
+
+Actividad: Fase 5 - Evaluacion Final POA
